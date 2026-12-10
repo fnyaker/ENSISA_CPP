@@ -1,0 +1,29 @@
+# Fichiers CMake (on ne garde que le code et les headers)
+CMakeLists.txt
+
+# Artefacts produits par CMake
+CMakeFiles/
+CMakeCache.txt
+CMakeScripts/
+CMakeScratch/
+cmake_install.cmake
+cmake-build-*/
+Makefile
+compile_commands.json
+Testing/
+
+# Exécutables compilés
+ENSISA_CPP_PokemonTrade
+ENSISA_CPP_TimeSeries
+ENSISA_CPP_TPTEST
+
+# Fichiers objets et bibliothèques
+*.o
+*.obj
+*.a
+*.so
+
+# Éditeurs / IDE
+.idea/
+.vscode/
+*.swp
